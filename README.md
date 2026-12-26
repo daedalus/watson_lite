@@ -1,5 +1,7 @@
 # watson-lite
 
+I, Darío Clavijo can only take credit for prompting several LLMs to make this piece of work.
+
 A Watson-inspired extractive QA system that runs on a laptop.  
 **No LLM. No trained weights of your own. No paid APIs.**
 
